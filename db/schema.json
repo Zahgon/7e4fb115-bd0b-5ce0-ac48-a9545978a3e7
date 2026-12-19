@@ -1,0 +1,180 @@
+{
+ "test_database.fs_chunks": {
+  "documents": 36,
+  "fields": [
+   "_id",
+   "data",
+   "files_id",
+   "n"
+  ]
+ },
+ "test_database.club_contacts": {
+  "documents": 58,
+  "fields": [
+   "_id",
+   "address",
+   "base",
+   "club_id",
+   "email",
+   "logo_ref.content_type",
+   "logo_ref.filename",
+   "logo_ref.id",
+   "logo_url",
+   "name",
+   "phone",
+   "website"
+  ]
+ },
+ "test_database.login_attempts": {
+  "documents": 4,
+  "fields": [
+   "_id",
+   "count",
+   "identifier",
+   "until"
+  ]
+ },
+ "test_database.fpf_mappings": {
+  "documents": 11,
+  "fields": [
+   "_id",
+   "category",
+   "competition",
+   "competition_id",
+   "escalao",
+   "id",
+   "key",
+   "season_id",
+   "team_name"
+  ]
+ },
+ "test_database.users": {
+  "documents": 3,
+  "fields": [
+   "_id",
+   "created_at",
+   "email",
+   "escalao",
+   "funcao",
+   "id",
+   "name",
+   "password_hash",
+   "role"
+  ]
+ },
+ "test_database.cron_runs": {
+  "documents": 0,
+  "fields": []
+ },
+ "test_database.teams": {
+  "documents": 31,
+  "fields": [
+   "_id",
+   "email",
+   "id",
+   "logo",
+   "logo.content_type",
+   "logo.filename",
+   "logo.id",
+   "name",
+   "name_key"
+  ]
+ },
+ "test_database.vehicle_logs": {
+  "documents": 0,
+  "fields": []
+ },
+ "test_database.fs_files": {
+  "documents": 36,
+  "fields": [
+   "_id",
+   "chunkSize",
+   "filename",
+   "length",
+   "metadata.content_type",
+   "uploadDate"
+  ]
+ },
+ "test_database.matches": {
+  "documents": 105,
+  "fields": [
+   "_id",
+   "competition",
+   "competition_type",
+   "convocatoria",
+   "created_at",
+   "email_proof",
+   "escalao",
+   "fpf_key",
+   "fpf_mapping_key",
+   "fpf_match_id",
+   "fpf_synced_at",
+   "fpf_team_name",
+   "home_away",
+   "id",
+   "infra_checks",
+   "is_concentration",
+   "kickoff",
+   "kit.gk.shirt",
+   "kit.gk.shorts",
+   "kit.gk.socks",
+   "kit.outfield.shirt",
+   "kit.outfield.shorts",
+   "kit.outfield.socks",
+   "kit.vests",
+   "kit_photos",
+   "match_date",
+   "matchsheet",
+   "nonconformities",
+   "notes",
+   "official",
+   "opponent",
+   "opponent_address",
+   "opponent_email",
+   "opponent_logo.content_type",
+   "opponent_logo.filename",
+   "opponent_logo.id",
+   "phone_contact.name",
+   "phone_contact.phone",
+   "phone_contact.role",
+   "received_info",
+   "result_them",
+   "result_us",
+   "season",
+   "source",
+   "transport.comitiva",
+   "transport.vehicles",
+   "venue",
+   "video_link"
+  ]
+ },
+ "test_database.expenses": {
+  "documents": 0,
+  "fields": []
+ },
+ "test_database.fpf_status": {
+  "documents": 2,
+  "fields": [
+   "_id",
+   "at",
+   "error",
+   "id",
+   "last_ok",
+   "last_run",
+   "running",
+   "started_at",
+   "stats.competitions",
+   "stats.created",
+   "stats.errors",
+   "stats.updated",
+   "trigger"
+  ]
+ },
+ "test_database.fpf_fixture_cache": {
+  "documents": 3,
+  "fields": [
+   "_id",
+   "fixture_id"
+  ]
+ }
+}
